@@ -1,0 +1,419 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+}
+
+.nav {
+  background-color: #eee;
+  display: flex;
+  justify-content: space-evenly;
+  margin: 0px;
+  padding: 0px;
+  width: 100%;
+  position: relative;
+}
+nav {
+  border-bottom: 2px solid #208bad;
+}
+.container {
+  width: 100%;
+  margin: 0 15px;
+  background-color: #eee;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  height: 50px;
+}
+
+ul {
+  list-style: none;
+  display: inline-block;
+  margin-left: 5vw;
+}
+
+ul li {
+  display: inline-block;
+  margin: 0px 10px;
+  font-size: 1.5vw;
+}
+
+/* ul li:hover {
+  display: inline-block;
+  margin: 0px 10px;
+  font-size: 1.5vw;
+  color: red;
+  font-weight: bold;
+  border-bottom: 2px solid red;
+  cursor: pointer;
+} */
+
+div.ul-container {
+  display: inline-block;
+}
+
+.iti {
+  color: red;
+  letter-spacing: 2px;
+  align-self: center;
+}
+.iti a{
+    text-decoration: none;
+    color: red;
+}
+.iti:hover {
+  color: red;
+  letter-spacing: 2px;
+  align-self: center;
+  font-weight: bold;
+  border-bottom: 2px solid red;
+  cursor: pointer;
+}
+
+.about {
+  width: 80%;
+  background-color: #eee;
+  padding: 30px;
+  border: 2px solid transparent;
+  border-radius: 10px;
+  line-height: 25px;
+  display: inline-block;
+   position: absolute;
+  left: 180px;
+  top: 200px;
+}
+.breif {
+  width: fit-content;
+  background-color: #eee;
+  padding: 10px;
+  border: 2px solid transparent;
+  border-radius:0 10px 10px 0;
+  font-weight: bold;
+  color: red;
+  display: inline-block;
+  position: absolute;
+  left: 180px;
+  top: 120px;
+  border-left: 4px solid red ;
+}
+
+.v-ul-container ul {
+  display: inline-flex;
+  width: 140px;
+  height: 100%;
+  flex-direction: column;
+  justify-content: start;
+  position: absolute;
+  margin: 0;
+  padding: 10px 10px;
+  background-color: #eee;
+  box-sizing: border-box;
+  z-index: -1;
+}
+
+.v-ul-container ul li {
+  padding-top: 10px;
+  
+}
+
+
+.linkedin-profile{
+    height: 150px;
+    width: 150px;
+    border: 2px solid red;
+    border-radius: 50%;
+    position: absolute;
+    left: 180px;
+  top: 120px;
+}
+
+.linkedin-profile-cap a{
+    text-decoration: none;
+    color: #0C64C5;
+    font-size: xx-large;
+    font-weight: bold;
+       position: absolute;
+    left: 400px;
+  top: 170px;
+
+}
+
+.whatsapp-profile{
+    height: 150px;
+    width: 150px;
+    position: absolute;
+    left: 180px;
+  top: 370px;
+}
+
+.whatsapp-profile-cap a{
+    text-decoration: none;
+    color: #0C64C5;
+    font-size: xx-large;
+    font-weight: bold;
+       position: absolute;
+    left: 400px;
+  top: 430px;
+
+}
+
+.ministir-profile{
+    height: 150px;
+    width: 150px;
+    position: absolute;
+    left: 180px;
+  top: 370px;
+}
+
+.ministir-cap a{
+    text-decoration: none;
+    color: red;
+    font-size: large;
+    font-weight: bold;
+       position: absolute;
+    left: 400px;
+  top: 450px;
+
+}
+
+ul li a {
+    text-decoration: none;
+    color: black;
+}
+
+
+ul li a:hover {
+  display: inline-block;
+  margin: 5px ;
+  font-size: 1.5vw;
+  color: red;
+  font-weight: bold;
+  border-bottom: 2px solid red;
+  cursor: pointer;
+}
+
+
+
+      .form  {
+    width: 250px;
+    height: 560px;
+    background-color: #EEE;
+    position: absolute;
+    left: calc((100% - 250px ) / 2);
+    top: 75px;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 3px solid #178490 ;
+    border-radius: 5px;
+
+
+}
+div.form div{
+    position: absolute;
+    margin-top: -35px;
+    display: flex;
+   }
+
+.submit{
+    background-color: #178490;
+    width: 100%;
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    bottom: 4px;
+    padding: 5px;
+    border: 2px solid transparent;
+    border-radius: 4px;
+    color: white ;
+    
+}
+
+input{
+    border: 1px solid transparent;
+    border-radius: 4px;
+}
+ label{
+    position: absolute;
+    margin-bottom: 5px;
+ }
+ .submit:hover{
+    border-color: black;
+    color: black;
+ }
+
+ h2{
+    margin-bottom: 0;
+    margin-top: 15px;
+}
+
+
+form input:focus{
+    border-color: #178490;
+}
+
+
+
+div.img-container{
+  display: inline-flex;
+  width: 1070px;
+  height: 400px;
+  position: absolute;
+  left: 140px;
+}
+
+img.pic1,
+img.pic2,
+img.pic3,
+img.pic4{
+border: 2px solid transparent;
+border-radius: 15px;
+}
+
+img.pic1{
+  height: 250px;
+  width: 450px;
+  position: absolute;
+  top: 20px;
+  left: 40px;
+}
+
+
+
+img.pic2{
+  height: 250px;
+  width: 450px;
+  position: absolute;
+  top: 290px;
+  left: 40px;
+}
+
+img.pic3{
+  height: 250px;
+  width: 450px;
+  position: absolute;
+  top: 20px;
+  right: 40px;
+}
+
+img.pic4{
+  height: 250px;
+  width: 450px;
+  position: absolute;
+  top: 290px;
+  right: 40px;
+}
+
+table, td, th {  
+  border: 1px solid #ddd;
+  text-align: left;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  
+}
+
+th, td {
+  padding: 15px;
+}
+
+table.format, td, th {  
+  border: 1px solid #ddd;
+  text-align: left;
+}
+
+table.format {
+  border-collapse: collapse;
+  width: 100%;
+  
+}
+
+table.format th, table.format td {
+  padding: 5.5px;
+}
+
+
+
+.degree-table {
+  width: 80%;
+  background-color: #eee;
+  padding: 30px;
+  border: 2px solid transparent;
+  border-radius: 10px;
+  line-height: 25px;
+  display: inline-block;
+   position: absolute;
+  left: 180px;
+  top: 120px;
+}
+.degree {
+  width: fit-content;
+  background-color: #eee;
+  padding: 10px;
+  border: 2px solid transparent;
+  border-radius:0 10px 10px 0;
+  font-weight: bold;
+  color: red;
+  display: inline-block;
+  position: absolute;
+  left: 180px;
+  top: 65px;
+  border-left: 4px solid red ;
+}
+
+
+
+
+div.video-container{
+  display: inline-flex;
+  width: 1070px;
+  height: 400px;
+  position: absolute;
+  left: 140px;
+}
+
+video.pic1,
+video.pic2,
+video.pic3,
+video.pic4{
+border: 2px solid transparent;
+border-radius: 15px;
+}
+
+video.pic1{
+  height: 250px;
+  width: 450px;
+  position: absolute;
+  top: 20px;
+  left: 40px;
+}
+
+
+
+video.pic2{
+  height: 250px;
+  width: 450px;
+  position: absolute;
+  top: 290px;
+  left: 40px;
+}
+
+video.pic3{
+  height: 250px;
+  width: 450px;
+  position: absolute;
+  top: 20px;
+  right: 40px;
+}
+
+video.pic4{
+  height: 250px;
+  width: 450px;
+  position: absolute;
+  top: 290px;
+  right: 40px;
+}
